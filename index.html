@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KMZ/KML Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>KMZ / KML / CSV Converter</h1>
+
+  <h2>1. تحويل KMZ/KML إلى KML</h2>
+  <input type="file" id="fileInput">
+  <button onclick="convert()">Convert to KML</button>
+  <p id="status"></p>
+
+  <h2>2. تحويل KML إلى CSV</h2>
+  <input type="file" id="kmlToCsvInput">
+  <button onclick="convertKmlToCsv()">Convert KML to CSV</button>
+  <p id="status2"></p>
+
+  <h2>3. تحويل CSV إلى KML</h2>
+  <input type="file" id="csvToKmlInput">
+  <button onclick="convertCsvToKml()">Convert CSV to KML</button>
+  <p id="status3"></p>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.7.1/jszip.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
